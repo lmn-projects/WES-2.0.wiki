@@ -1,6 +1,6 @@
 Welcome to the WEC-2.0 wiki!
 
-Instructions for using the ble_mouse.py script
+Instructions for using the _ble_mouse.py_ script
 
 1. Navigate to the directory housing the _ble_mouse.py_ program using Windows Explorer.
 2. In the line displaying the current path, type "cmd" and press the "Enter" key. This action will initiate the standard Windows console at its present location, opening in a separate window.
