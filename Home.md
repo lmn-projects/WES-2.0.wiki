@@ -1,1 +1,1 @@
-Welcome to the WEC-2.0 wiki!
+Welcome to the WES-2.0 wiki!
