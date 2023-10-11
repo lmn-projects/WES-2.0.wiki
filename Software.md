@@ -1,4 +1,4 @@
-Welcome to the WEC-2.0 wiki!
+Welcome to the WES-2.0 wiki!
 
 Instructions for using the _ble_mouse.py_ script
 
