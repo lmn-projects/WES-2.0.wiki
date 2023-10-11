@@ -4,10 +4,10 @@ Instructions for using the _ble_mouse.py_ script
 
 1. Navigate to the directory housing the _ble_mouse.py_ program using Windows Explorer.
 2. In the line displaying the current path, type "cmd" and press the "Enter" button. This action will initiate the standard Windows console at its present location, opening in a separate window.
-3. Enter the launch command in the console line as follows: ble_mouse.py [Frequency] [list of channels]
+3. Enter the launch command in the console line as follows: ble_mouse.py [frequency] [channel list]
 
 Where:
-Frequency - Refers to the sampling rate with valid values being 1000, 500, 250, 125, or 62.
+frequency - Refers to the sampling rate with valid values being 1000, 500, 250, 125, or 62.
 Channel list - Denotes the specific channel numbers from which data will be received. These values range from 1 to 32 and are separated by a space.
 
 Based on the selected sample rate, the following number of channels are expected:
