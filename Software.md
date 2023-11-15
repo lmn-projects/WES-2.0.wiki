@@ -2,9 +2,12 @@ Welcome to the WES-2.0 wiki!
 
 Instructions for using the _ble_mouse.py_ script
 
-1. Navigate to the directory housing the _ble_mouse.py_ program using Windows Explorer.
-2. In the line displaying the current path, type "cmd" and press the "Enter" button. This action will initiate the standard Windows console at its present location, opening in a separate window.
-3. Enter the launch command in the console line as follows: ble_mouse.py [frequency] [channel list]
+1. Activate Bluetooth on the computer, then connect the battery to the wireless module. Subsequently, establish a connection with the device 'Mouse_UART'.
+2. Identify the MAC address of 'Mouse_UART' and specify it in the 'ble_mouse.py' file on the 'address' line. Example: address = "D5:57:15:07:1D:A6".
+3. Navigate to the directory housing the ble_mouse.py program using Windows Explorer.
+4. In the line displaying the current path, type "cmd" and press the "Enter" button. This action will initiate the standard Windows console at its present location, opening in a separate window.
+5. Install the 'bleak' and 'keyboard' modules using the command 'pip install bleak keyboard'.
+6. Enter the launch command in the console line as follows: ble_mouse.py [frequency] [channel list]
 
 Where:
 frequency - Refers to the sampling rate with valid values being 1000, 500, 250, 125, or 62.
